@@ -25,6 +25,19 @@ $50,432 open), and the consequence (the cover rally caps just under
 breakeven), which is what pins the exact print at $49,640 instead of
 a range or a direction.
 
+## How it was picked
+
+Eight variants across four premises (trapped-buyer resistance,
+short covering, a two-session floor, dip absorption) were scored on
+a nine-point checklist; the top three were paired head to head with
+the order flipped, and this line won both pairings in both orders.
+The alternatives described where price had been; this one names who
+must sell, at what level, and why that caps Friday's close — the
+mechanism a market strategist would actually trade on. Context used
+was limited to the dated price levels in the line itself (Dec 10 open
+$50,432, Dec 10–11 closes near $46,940, Dec 12 close $48,167); no
+flow, funding, or open-interest figures were invented to dress it up.
+
 ## Run it
 
 ```sh

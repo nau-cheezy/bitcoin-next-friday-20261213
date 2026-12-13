@@ -8,6 +8,21 @@ characters, plain ASCII, no trailing newline in the written file.
 Why this call: buyers trapped at the Dec 10 open of $50,432 sell the
 rebound into the round $50,000 level, so Friday Dec 18 stalls just
 under their breakeven at $49,640.
+
+How the line was chosen: eight variants were drafted across four
+premises (trapped-buyer resistance at $50,000, short covering above
+the Dec 12 close, a two-session floor near $46,940, and dip absorption
+at the Dec 13 low), each scored against a nine-point checklist, and
+the top three were paired head to head with the presentation order
+flipped. The trapped-buyer line won both pairings in both orders
+because it is the only one that names an actor with a reason to trade
+at a specific level on the way up: Dec 10 buyers defending breakeven
+just under $50,432. That mechanism, not a range or a direction, is
+what pins the exact Friday print below $50,000. The number $49,640
+sits close enough to the ceiling to express a real rebound, yet far
+enough under it that the breakeven supply, not fresh demand, sets the
+close. No conditional wording is used, so the call can be graded
+against the actual Friday print without ambiguity.
 """
 import os
 import sys
