@@ -32,6 +32,8 @@ MAX_CHARS = 160
 
 
 def main() -> int:
+    # Encode first: a non-ASCII character raises here, before any file
+    # is touched, so a broken entry can never leave a partial output.
     entry = ENTRY.encode("ascii")
     # Fail loudly instead of writing anything if the gate is broken:
     # exactly one line, within 1-160 characters, no stray whitespace.
